@@ -303,18 +303,4 @@ Through this project, the following concepts can be understood:
 
 ---
 
-## 👨‍💻 Author
-
-**Mani Ratan**
-
-B.Tech – Computer Science and Engineering (AI & Data Science)
-
-IIIT Senapati, Manipur
-
-- GitHub: https://github.com/mani787060
-- Kaggle: https://www.kaggle.com/mani787060
-- LinkedIn: https://www.linkedin.com/in/mani-ratan-159963289
-
----
-
 ⭐ If you find this project useful for learning feature engineering and Scikit-learn preprocessing, consider giving the repository a star.
